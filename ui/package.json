@@ -5,7 +5,7 @@
       "@eslint/js": "^9.21.0",
       "eslint": "^9.21.0",
       "jsdom": "^23.0.1",
-      "vitest": "^1.0.2",
+      "vitest": "^3.2.4",
       "typescript-eslint": "^8.17.0"
     },
     "pnpm": {
@@ -28,6 +28,12 @@
             "postcss-normalize": "*"
           }
         }
+      },
+      "overrides": {
+        "qs@6": "6.16.2",
+        "body-parser@1": "1.20.9",
+        "css-what@7": "8.1.0",
+        "domutils@3": "4.1.0"
       }
     }
 }
